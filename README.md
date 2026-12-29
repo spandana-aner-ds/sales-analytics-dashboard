@@ -33,27 +33,25 @@ This project analyzes retail sales data and presents important business metrics 
 
 ### 1. Dashboard Overview
 
-![Dashboard Overview](screenshots/dashboard_overview.png)
+![Dashboard Overview](./dashboard_overview.png)
 
 ### 2. Sales Analysis
 
-![Sales Analysis](screenshots/sales_analysis.png)
+![Sales Analysis](./sales_analysis.png)
 
 ### 3. Business Insights
 
-![Business Insights](screenshots/business_insights.png)
+![Business Insights](./business_insights.png)
 
 ## 📂 Project Structure
 
 ```text
-Sales_Analytics_Dashboard/
+sales-analytics-dashboard/
 │
 ├── Data/
-├── screenshots/
-│   ├── dashboard_overview.png
-│   ├── sales_analysis.png
-│   └── business_insights.png
-│
+├── dashboard_overview.png
+├── sales_analysis.png
+├── business_insights.png
 ├── app.py
 ├── data_cleaning.py
 ├── eda.py
@@ -70,15 +68,15 @@ The dataset is not included in this repository. Download it separately from:
 
 [Sample Superstore Dataset – Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
 
-Place the CSV files inside the `Data/` folder before running the project.
+Place the CSV file inside the `Data/` folder before running the project.
 
 ## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Sales_Analytics_Dashboard
+git clone https://github.com/spandana-aner-ds/sales-analytics-dashboard.git
+cd sales-analytics-dashboard
 ```
 
 ### 2. Create a virtual environment
@@ -87,9 +85,7 @@ cd Sales_Analytics_Dashboard
 python -m venv venv
 ```
 
-### 3. Activate the environment
-
-Windows PowerShell:
+### 3. Activate the environment (Windows PowerShell)
 
 ```powershell
 .\venv\Scripts\Activate.ps1
@@ -103,11 +99,9 @@ pip install -r requirements.txt
 
 ### 5. Prepare the dataset
 
-Place the original file inside:
+Download the Sample Superstore dataset from Kaggle and place the CSV file inside the `Data/` folder.
 
-```text
-Data/Sample - Superstore.csv
-```
+Rename it to `Sample - Superstore.csv` if your code expects that filename.
 
 ### 6. Run data cleaning
 
